@@ -1,4 +1,8 @@
-<img width="1000" height="200" alt="1000029860" src="https://github.com/user-attachments/assets/149c938e-65c6-4e5c-b839-71d7298f9f0d" />
+<img width="2013" height="1828" alt="1000029862" src="https://github.com/user-attachments/assets/1c65fb41-cba5-441c-b2ae-85377d429cfc" />
 
 
-hi  
+
+˙⋆✮ *Like a moth to a flame.. prepare yourselves, vermin.*
+
+
+<img width="1420" height="1529" alt="1000029864" src="https://github.com/user-attachments/assets/32c86154-2257-4d0b-a70a-b7a8fba90561" />
