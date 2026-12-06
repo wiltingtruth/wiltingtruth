@@ -8,18 +8,19 @@
 ──── ♱⃓ ────
 
 
-soft sharing pvc and pest yume
+˙⋆✮ soft sharing pvc and pest yume
+
 doubles iwec
 
 
 ──── ♱⃓ ────
 
 
-she/he , int freely , iwecuf , ask to bmf , I will block if you're weird
+˙⋆✮ she/he , int freely , iwecuf , ask to bmf , I will block if you're weird
 
 
 ──── ♱⃓ ────
 
-fandoms: crk , regretevator , brawl stars , steven universe , saiki k
+˙⋆✮ fandoms: crk , regretevator , brawl stars , steven universe , saiki k
 
 <img width="1420" height="300" alt="1000029864" src="https://github.com/user-attachments/assets/32c86154-2257-4d0b-a70a-b7a8fba90561" />
