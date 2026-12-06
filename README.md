@@ -16,7 +16,7 @@ doubles iwec
 ──── ♱⃓ ────
 
 
-˙⋆✮ she/he , int freely , iwecuf , ask to bmf , I will block if you're weird
+˙⋆✮ she/he , int freely , iwecuf , ask to bmf , pansexual , I will block if you're weird
 
 
 ──── ♱⃓ ────
