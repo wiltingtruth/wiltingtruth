@@ -21,6 +21,6 @@ doubles iwec
 
 ──── ♱⃓ ────
 
-˙⋆✮ fandoms: crk , regretevator , brawl stars , steven universe , saiki k
+˙⋆✮ fandoms: crk , regretevator , brawl stars , steven universe , saiki k , cyberpunk: edgerunners 
 
 <img width="1420" height="300" alt="1000029864" src="https://github.com/user-attachments/assets/32c86154-2257-4d0b-a70a-b7a8fba90561" />
